@@ -20,7 +20,9 @@
     "test:client": "npm --workspace=client run test"
   },
   "devDependencies": {
-    "concurrently": "^8.2.2"
+    "@types/node": "^22",
+    "concurrently": "^8.2.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   }
 }
-
